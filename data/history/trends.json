@@ -1,7 +1,42 @@
 {
-  "updated_at": "2026-11-30T14:58:02.765666+08:00",
+  "updated_at": "2026-12-01T22:59:56.323315+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-01",
+      "total_items": 20,
+      "avg_score": 6.2,
+      "max_score": 7.0,
+      "crowd_hot_count": 0,
+      "avg_crowd_heat": 0.0,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 8,
+        "T2": 12
+      },
+      "top_keywords": [
+        [
+          "State",
+          1
+        ],
+        [
+          "Open Source",
+          1
+        ],
+        [
+          "Hugging Face",
+          1
+        ],
+        [
+          "Forgotten",
+          1
+        ],
+        [
+          "Stress",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-11-30",
       "total_items": 20,
@@ -3178,41 +3213,6 @@
         ],
         [
           "Introducing Gemini",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-02",
-      "total_items": 20,
-      "avg_score": 6.3,
-      "max_score": 7.0,
-      "crowd_hot_count": 0,
-      "avg_crowd_heat": 0.0,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 9,
-        "T2": 11
-      },
-      "top_keywords": [
-        [
-          "Introducing",
-          2
-        ],
-        [
-          "How",
-          2
-        ],
-        [
-          "BenchMIRT",
-          1
-        ],
-        [
-          "What",
-          1
-        ],
-        [
-          "LLM",
           1
         ]
       ]
