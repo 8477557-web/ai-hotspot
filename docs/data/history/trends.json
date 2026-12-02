@@ -1,7 +1,42 @@
 {
-  "updated_at": "2026-12-01T22:59:56.323315+08:00",
+  "updated_at": "2026-12-03T04:42:07.313057+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-03",
+      "total_items": 20,
+      "avg_score": 6.6,
+      "max_score": 7.0,
+      "crowd_hot_count": 2,
+      "avg_crowd_heat": 0.3,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 15,
+        "T2": 5
+      },
+      "top_keywords": [
+        [
+          "NVIDIA Groq",
+          2
+        ],
+        [
+          "The",
+          1
+        ],
+        [
+          "Boost Protein Expression",
+          1
+        ],
+        [
+          "Predict Variant Effects",
+          1
+        ],
+        [
+          "CodonFM",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-01",
       "total_items": 20,
@@ -3177,42 +3212,6 @@
         ],
         [
           "NVIDIA PAIR Virtual Inference Router Expands Available Compute",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-03",
-      "total_items": 20,
-      "avg_score": 6.2,
-      "max_score": 7.0,
-      "crowd_hot_count": 4,
-      "avg_crowd_heat": 0.7,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 8,
-        "T1.5": 1,
-        "T2": 11
-      },
-      "top_keywords": [
-        [
-          "The Modern CUDA Toolbox",
-          1
-        ],
-        [
-          "Practice",
-          1
-        ],
-        [
-          "Step-by-Step Optimization Walkthrough",
-          1
-        ],
-        [
-          "Proactive",
-          1
-        ],
-        [
-          "Introducing Gemini",
           1
         ]
       ]
