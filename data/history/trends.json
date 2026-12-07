@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-06T14:28:34.637393+08:00",
+  "updated_at": "2026-12-07T14:57:48.960297+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-07",
+      "total_items": 20,
+      "avg_score": 5.8,
+      "max_score": 5.8,
+      "crowd_hot_count": 1,
+      "avg_crowd_heat": 0.2,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T2": 20
+      },
+      "top_keywords": [
+        [
+          "Pinecone",
+          1
+        ],
+        [
+          "PostgreSQL",
+          1
+        ],
+        [
+          "边搜边筛",
+          1
+        ],
+        [
+          "Token",
+          1
+        ],
+        [
+          "MaxText",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-06",
       "total_items": 20,
@@ -3178,41 +3212,6 @@
         ],
         [
           "QCon",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-07",
-      "total_items": 20,
-      "avg_score": 5.9,
-      "max_score": 7.0,
-      "crowd_hot_count": 1,
-      "avg_crowd_heat": 0.2,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 2,
-        "T2": 18
-      },
-      "top_keywords": [
-        [
-          "Alien Mind",
-          1
-        ],
-        [
-          "Research",
-          1
-        ],
-        [
-          "The",
-          1
-        ],
-        [
-          "OpenAI",
-          1
-        ],
-        [
-          "Muvon",
           1
         ]
       ]
