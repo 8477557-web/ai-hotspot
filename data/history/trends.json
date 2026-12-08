@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-07T14:57:48.960297+08:00",
+  "updated_at": "2026-12-08T18:17:37.213029+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-08",
+      "total_items": 20,
+      "avg_score": 5.9,
+      "max_score": 7.0,
+      "crowd_hot_count": 1,
+      "avg_crowd_heat": 0.2,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 1,
+        "T1.5": 2,
+        "T2": 17
+      },
+      "top_keywords": [
+        [
+          "Agent",
+          3
+        ],
+        [
+          "Agents",
+          2
+        ],
+        [
+          "AICon",
+          2
+        ],
+        [
+          "Post-quantum SSH",
+          1
+        ],
+        [
+          "Hub",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-07",
       "total_items": 20,
@@ -3177,41 +3213,6 @@
         ],
         [
           "AlphaGenome Atlas",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-08",
-      "total_items": 20,
-      "avg_score": 5.8,
-      "max_score": 6.5,
-      "crowd_hot_count": 0,
-      "avg_crowd_heat": 0.0,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 1,
-        "T2": 19
-      },
-      "top_keywords": [
-        [
-          "Supporting",
-          1
-        ],
-        [
-          "Ukraine",
-          1
-        ],
-        [
-          "Coding",
-          1
-        ],
-        [
-          "Agent",
-          1
-        ],
-        [
-          "QCon",
           1
         ]
       ]
