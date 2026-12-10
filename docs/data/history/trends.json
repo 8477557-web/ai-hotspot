@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-09T18:18:54.358220+08:00",
+  "updated_at": "2026-12-10T21:38:51.541770+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-10",
+      "total_items": 20,
+      "avg_score": 6.3,
+      "max_score": 7.0,
+      "crowd_hot_count": 3,
+      "avg_crowd_heat": 0.6,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 8,
+        "T1.5": 1,
+        "T2": 11
+      },
+      "top_keywords": [
+        [
+          "OpenAI",
+          2
+        ],
+        [
+          "QVAC TranscribePsy2",
+          1
+        ],
+        [
+          "More Accurate Multilingual Speech Recognition",
+          1
+        ],
+        [
+          "Phone",
+          1
+        ],
+        [
+          "Open",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-09",
       "total_items": 20,
@@ -3178,41 +3214,6 @@
         ],
         [
           "Codex",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-10",
-      "total_items": 20,
-      "avg_score": 6.2,
-      "max_score": 7.0,
-      "crowd_hot_count": 4,
-      "avg_crowd_heat": 1.4,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 6,
-        "T2": 14
-      },
-      "top_keywords": [
-        [
-          "When",
-          1
-        ],
-        [
-          "Use Encode-Prefill-Decode Disaggregation",
-          1
-        ],
-        [
-          "Accelerate Multimodal Model Serving",
-          1
-        ],
-        [
-          "CUDA Toolkit",
-          1
-        ],
-        [
-          "Adds Windows",
           1
         ]
       ]
