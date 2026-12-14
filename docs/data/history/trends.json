@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13T20:18:27.048298+08:00",
+  "updated_at": "2026-12-14T21:04:56.050184+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-14",
+      "total_items": 20,
+      "avg_score": 5.8,
+      "max_score": 5.8,
+      "crowd_hot_count": 0,
+      "avg_crowd_heat": 0.0,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T2": 20
+      },
+      "top_keywords": [
+        [
+          "数据库",
+          1
+        ],
+        [
+          "数据",
+          1
+        ],
+        [
+          "据库",
+          1
+        ],
+        [
+          "不抽帧",
+          1
+        ],
+        [
+          "不抽",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-13",
       "total_items": 20,
@@ -3179,41 +3213,6 @@
         ],
         [
           "Perplexity",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-14",
-      "total_items": 20,
-      "avg_score": 5.9,
-      "max_score": 7.0,
-      "crowd_hot_count": 1,
-      "avg_crowd_heat": 0.2,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 1,
-        "T2": 19
-      },
-      "top_keywords": [
-        [
-          "Perplexity",
-          1
-        ],
-        [
-          "GPT-6 Astra",
-          1
-        ],
-        [
-          "CERN",
-          1
-        ],
-        [
-          "RHEL",
-          1
-        ],
-        [
-          "Debian",
           1
         ]
       ]
