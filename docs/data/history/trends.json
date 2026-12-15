@@ -1,7 +1,42 @@
 {
-  "updated_at": "2026-12-14T21:04:56.050184+08:00",
+  "updated_at": "2026-12-16T02:54:09.334149+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-16",
+      "total_items": 20,
+      "avg_score": 6.9,
+      "max_score": 7.0,
+      "crowd_hot_count": 6,
+      "avg_crowd_heat": 1.7,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 19,
+        "T1.5": 1
+      },
+      "top_keywords": [
+        [
+          "Lyria",
+          1
+        ],
+        [
+          "Evolving",
+          1
+        ],
+        [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning",
+          1
+        ],
+        [
+          "LLMs",
+          1
+        ],
+        [
+          "The",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-14",
       "total_items": 20,
@@ -3178,41 +3213,6 @@
         ],
         [
           "MoE Models",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-15",
-      "total_items": 20,
-      "avg_score": 6.0,
-      "max_score": 7.0,
-      "crowd_hot_count": 3,
-      "avg_crowd_heat": 0.6,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 3,
-        "T2": 17
-      },
-      "top_keywords": [
-        [
-          "Accelerating Dropless MoE Training",
-          1
-        ],
-        [
-          "JAX",
-          1
-        ],
-        [
-          "NVIDIA Transformer Engine",
-          1
-        ],
-        [
-          "How Fyxer",
-          1
-        ],
-        [
-          "Perplexity",
           1
         ]
       ]
