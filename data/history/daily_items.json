@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-12-16T02:54:09.340324+08:00",
+  "updated_at": "2026-12-16T19:21:11.180961+08:00",
   "days": [
     {
       "date": "2026-12-16",
       "items": [
+        {
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "quality_score": 7.0,
+          "source_name": "OpenAI Blog",
+          "crowd_heat": 0.0,
+          "topic_tags": []
+        },
         {
           "title": "Lyria 4: Evolving music generation into co-production",
           "quality_score": 7.0,
@@ -19,14 +26,14 @@
           "topic_tags": []
         },
         {
-          "title": "The judgement bubble",
+          "title": "Dynamic Weird Machine Programming",
           "quality_score": 7.0,
           "source_name": "OpenAI Blog",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
-          "title": "Dynamic Weird Machine Programming",
+          "title": "The judgement bubble",
           "quality_score": 7.0,
           "source_name": "OpenAI Blog",
           "crowd_heat": 0.0,
@@ -36,7 +43,7 @@
           "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
           "quality_score": 7.0,
           "source_name": "NVIDIA Technical Blog",
-          "crowd_heat": 7.0,
+          "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
@@ -50,7 +57,7 @@
           "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
           "quality_score": 7.0,
           "source_name": "NVIDIA Technical Blog",
-          "crowd_heat": 3.5,
+          "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
@@ -68,79 +75,72 @@
           "topic_tags": []
         },
         {
+          "title": "Gemini Decision 2: A frontier decision model",
+          "quality_score": 6.8,
+          "source_name": "Google DeepMind",
+          "crowd_heat": 0.0,
+          "topic_tags": []
+        },
+        {
           "title": "How Meesho lets AI clear low-risk pull requests",
-          "quality_score": 7.0,
+          "quality_score": 6.5,
           "source_name": "OpenAI Blog",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
           "title": "AI use is accelerating. So is the gap between companies.",
-          "quality_score": 7.0,
+          "quality_score": 6.3,
           "source_name": "OpenAI Blog",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
-          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-          "quality_score": 7.0,
-          "source_name": "Hugging Face Blog",
+          "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+          "quality_score": 5.8,
+          "source_name": "InfoQ中国",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "quality_score": 7.0,
-          "source_name": "Hugging Face Blog",
-          "crowd_heat": 7.0,
-          "topic_tags": []
-        },
-        {
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "quality_score": 7.0,
-          "source_name": "OpenAI Blog",
-          "crowd_heat": 10.0,
-          "topic_tags": []
-        },
-        {
-          "title": "Meet Skydive",
-          "quality_score": 6.9,
-          "source_name": "OpenAI Blog",
+          "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+          "quality_score": 5.8,
+          "source_name": "InfoQ中国",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
-          "title": "Is insurance the answer?",
-          "quality_score": 6.9,
-          "source_name": "OpenAI Blog",
+          "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+          "quality_score": 5.8,
+          "source_name": "InfoQ中国",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
-          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-          "quality_score": 6.7,
-          "source_name": "Microsoft Research",
-          "crowd_heat": 3.5,
-          "topic_tags": []
-        },
-        {
-          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-          "quality_score": 6.7,
-          "source_name": "NVIDIA Technical Blog",
-          "crowd_heat": 3.5,
-          "topic_tags": []
-        },
-        {
-          "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-          "quality_score": 6.7,
-          "source_name": "NVIDIA Technical Blog",
+          "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+          "quality_score": 5.8,
+          "source_name": "InfoQ中国",
           "crowd_heat": 0.0,
           "topic_tags": []
         },
         {
-          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
-          "quality_score": 6.2,
-          "source_name": "Facebook Engineering",
+          "title": "Chrome 154 原生支持响应式 iframe，但开发者还不能删掉旧代码",
+          "quality_score": 5.8,
+          "source_name": "InfoQ中国",
+          "crowd_heat": 0.0,
+          "topic_tags": []
+        },
+        {
+          "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+          "quality_score": 5.8,
+          "source_name": "InfoQ中国",
+          "crowd_heat": 0.0,
+          "topic_tags": []
+        },
+        {
+          "title": "Positronic-Robotics/positronic",
+          "quality_score": 5.8,
+          "source_name": "GitHub AI 新项目",
           "crowd_heat": 0.0,
           "topic_tags": []
         }

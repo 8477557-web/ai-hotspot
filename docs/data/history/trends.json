@@ -1,20 +1,28 @@
 {
-  "updated_at": "2026-12-16T02:54:09.334149+08:00",
+  "updated_at": "2026-12-16T19:21:11.173621+08:00",
   "total_days": 90,
   "days": [
     {
       "date": "2026-12-16",
       "total_items": 20,
-      "avg_score": 6.9,
+      "avg_score": 6.5,
       "max_score": 7.0,
-      "crowd_hot_count": 6,
-      "avg_crowd_heat": 1.7,
+      "crowd_hot_count": 0,
+      "avg_crowd_heat": 0.0,
       "topic_distribution": {},
       "source_distribution": {
-        "T1": 19,
-        "T1.5": 1
+        "T1": 13,
+        "T2": 7
       },
       "top_keywords": [
+        [
+          "AICon",
+          2
+        ],
+        [
+          "How Deutsche Telekom",
+          1
+        ],
         [
           "Lyria",
           1
@@ -25,14 +33,6 @@
         ],
         [
           "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning",
-          1
-        ],
-        [
-          "LLMs",
-          1
-        ],
-        [
-          "The",
           1
         ]
       ]
