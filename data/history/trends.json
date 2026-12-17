@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-16T19:21:11.173621+08:00",
+  "updated_at": "2026-12-17T13:04:28.579919+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-17",
+      "total_items": 20,
+      "avg_score": 6.3,
+      "max_score": 7.0,
+      "crowd_hot_count": 0,
+      "avg_crowd_heat": 0.0,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 10,
+        "T1.5": 1,
+        "T2": 9
+      },
+      "top_keywords": [
+        [
+          "Agent",
+          2
+        ],
+        [
+          "Pushing",
+          1
+        ],
+        [
+          "Gemini Live",
+          1
+        ],
+        [
+          "Gemini Live Duplex",
+          1
+        ],
+        [
+          "Streaming Market Data",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-16",
       "total_items": 20,
@@ -3178,41 +3214,6 @@
         ],
         [
           "MLPerf Edge Agentic Benchmark",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-16",
-      "total_items": 20,
-      "avg_score": 6.2,
-      "max_score": 7.0,
-      "crowd_hot_count": 2,
-      "avg_crowd_heat": 0.3,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 6,
-        "T2": 14
-      },
-      "top_keywords": [
-        [
-          "Introducing Gemini",
-          1
-        ],
-        [
-          "Live",
-          1
-        ],
-        [
-          "Live Extended Thinking",
-          1
-        ],
-        [
-          "Dense",
-          1
-        ],
-        [
-          "MoE Models",
           1
         ]
       ]
