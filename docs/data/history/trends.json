@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-17T13:04:28.579919+08:00",
+  "updated_at": "2026-12-18T12:31:20.283720+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-18",
+      "total_items": 20,
+      "avg_score": 6.5,
+      "max_score": 7.0,
+      "crowd_hot_count": 2,
+      "avg_crowd_heat": 0.3,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T1": 14,
+        "T1.5": 1,
+        "T2": 5
+      },
+      "top_keywords": [
+        [
+          "Decision",
+          2
+        ],
+        [
+          "Fine-Tuning NVIDIA Nemotron",
+          1
+        ],
+        [
+          "Model Handoff",
+          1
+        ],
+        [
+          "Adding",
+          1
+        ],
+        [
+          "LLM",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-17",
       "total_items": 20,
@@ -3179,41 +3215,6 @@
         ],
         [
           "Law",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-17",
-      "total_items": 20,
-      "avg_score": 6.4,
-      "max_score": 7.0,
-      "crowd_hot_count": 4,
-      "avg_crowd_heat": 0.9,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 13,
-        "T2": 7
-      },
-      "top_keywords": [
-        [
-          "How",
-          3
-        ],
-        [
-          "Use AI Agents",
-          1
-        ],
-        [
-          "Prepare",
-          1
-        ],
-        [
-          "TensorRT Edge-LLM Completes",
-          1
-        ],
-        [
-          "MLPerf Edge Agentic Benchmark",
           1
         ]
       ]
