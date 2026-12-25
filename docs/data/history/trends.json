@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-24T13:22:27.369077+08:00",
+  "updated_at": "2026-12-25T13:04:50.383324+08:00",
   "total_days": 90,
   "days": [
+    {
+      "date": "2026-12-25",
+      "total_items": 20,
+      "avg_score": 5.8,
+      "max_score": 5.8,
+      "crowd_hot_count": 3,
+      "avg_crowd_heat": 0.7,
+      "topic_distribution": {},
+      "source_distribution": {
+        "T2": 20
+      },
+      "top_keywords": [
+        [
+          "Agent",
+          2
+        ],
+        [
+          "Azure Repos",
+          1
+        ],
+        [
+          "Copilot",
+          1
+        ],
+        [
+          "B2B",
+          1
+        ],
+        [
+          "Demo",
+          1
+        ]
+      ]
+    },
     {
       "date": "2026-12-24",
       "total_items": 20,
@@ -3180,41 +3214,6 @@
         ],
         [
           "Biological Foundation Models",
-          1
-        ]
-      ]
-    },
-    {
-      "date": "2026-09-24",
-      "total_items": 20,
-      "avg_score": 6.9,
-      "max_score": 7.0,
-      "crowd_hot_count": 0,
-      "avg_crowd_heat": 0.0,
-      "topic_distribution": {},
-      "source_distribution": {
-        "T1": 19,
-        "T1.5": 1
-      },
-      "top_keywords": [
-        [
-          "OpenAI",
-          4
-        ],
-        [
-          "How",
-          3
-        ],
-        [
-          "GPT-6 Astra",
-          2
-        ],
-        [
-          "Southeast Asia",
-          2
-        ],
-        [
-          "Introducing NV-Reason-CT Open",
           1
         ]
       ]
